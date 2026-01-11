@@ -12,3 +12,9 @@ class Student {
         cout << "Age: " << age << endl;
     }
 };
+
+int main() {
+    Student student1;
+    student1.displayInfo();
+    return 0;
+}
